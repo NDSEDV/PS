@@ -34,7 +34,7 @@ Dieses Repo (`ndsedv/ps`) sammelt meine frei veröffentlichten PowerShell-GUI-To
 → Volles Glossar: `memory/glossary.md`
 
 ## Offene Punkte
-- `SPN Manager.ps1` ist seit Commit d86ac1e leer (152 Zeilen gelöscht) – Absicht klären, Stand in f3bd4c1 wiederherstellbar.
+- `SPN Manager.ps1` ist seit Commit d86ac1e leer – von Jörn so gewollt, nicht wiederherstellen (alter Stand in f3bd4c1).
 - `Set RDP-Window-Size.ps1` ist ANSI/ISO-8859 statt UTF-8 mit BOM.
 - Mehrere Dateien ohne BOM (siehe Katalog) – Umlaute unter PowerShell 5.1 prüfen.
 

@@ -24,7 +24,7 @@ Blogartikel: siehe `README.md` (der-windows-papst.de, Datum im Pfad = Veröffent
 | PowerShell Script Launcher .bat | Menü zum Starten aller .ps1 im Ordner | – | 2025-08 | Konsole | UTF-8 (chcp 65001) | – |
 
 ## Auffälligkeiten
-- `SPN Manager.ps1`: letzter Commit d86ac1e hat den Inhalt gelöscht; vorheriger Stand in f3bd4c1.
+- `SPN Manager.ps1`: Inhalt in d86ac1e gelöscht – bewusst so belassen, nicht wiederherstellen (alter Stand in f3bd4c1).
 - Kopf von `SMIME …` hat `.SYNOPSIS AD Dashboard` (Copy-Paste-Rest).
 - Kopf von `RoboCopy Powershell GUI.ps1` beschreibt „AD-Benutzerinformationen exportieren“ (Copy-Paste-Rest).
 - Nutzung von `Get-WmiObject` (z. B. AdminCount) – unter PowerShell 7 nicht verfügbar, `Get-CimInstance` wäre zukunftssicher.
