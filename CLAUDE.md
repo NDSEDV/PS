@@ -39,6 +39,6 @@ Dieses Repo (`ndsedv/ps`) sammelt meine frei veröffentlichten PowerShell-GUI-To
 - Mehrere Dateien ohne BOM (siehe Katalog) – Umlaute unter PowerShell 5.1 prüfen.
 
 ## Präferenzen
-- Antworten und Texte auf Deutsch; bevorzugte Programmiersprache allgemein C#.
+- **Immer auf Deutsch antworten** – Chat, Rückfragen, Commit-Texte, Dokumentation. Bevorzugte Programmiersprache allgemein C#.
 - Für C#/WPF-Tools gelten die ISW-Skills (`isw-adtools-standards` u. a.); dieses Repo ist reines PowerShell.
 - Nur grün geprüften Code zurückgeben; neuere Änderungen von Jörn nie überschreiben.
